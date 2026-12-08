@@ -1,0 +1,15 @@
+{
+  "name": "1-todomvcsite",
+  "version": "1.0.0",
+  "description": "First Playwright Project",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "Manoranjan Panigrahi",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.10"
+  }
+}
